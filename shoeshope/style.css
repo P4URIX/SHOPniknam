@@ -1,0 +1,236 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "IranSans", sans-serif;
+}
+
+body {
+    font-family: 'Vazirmatn', sans-serif;
+    background: #B39DDB; /* بنفش */
+    margin: 0;
+    padding: 0;
+}
+
+
+/* هدر */
+header {
+    background: #4b0082; /* بنفش تیره */
+    color: white;
+    padding: 15px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+header nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+header nav a:hover {
+    color: #ffea00; /* زرد لیمویی */
+}
+
+/* بنر اصلی */
+.hero {
+    background: url("https://i.imgur.com/lN0ZxA3.jpeg") center/cover no-repeat;
+    height: 70vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-shadow: 0 0 10px black;
+}
+
+.hero h1 {
+    font-size: 48px;
+}
+
+.hero p {
+    margin: 10px 0 20px;
+    font-size: 20px;
+}
+
+.btn {
+    background: #ffea00;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-size: 18px;
+    color: #4b0082;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #e6d300;
+}
+
+/* محصولات */
+.products {
+    padding: 50px 0;
+    text-align: center;
+}
+
+.products h2 {
+    margin-bottom: 30px;
+    font-size: 32px;
+}
+
+.product-container {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.product-card {
+    background: white;
+    width: 250px;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px #ccc;
+    text-align: center;
+}
+
+.product-card img {
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+.product-card button {
+    background: #4b0082;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin-top: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.product-card button:hover {
+    background: #36005f;
+}
+
+/* درباره ما */
+.about, .contact {
+    padding: 40px 50px;
+    background: white;
+    margin: 30px auto;
+    width: 80%;
+    border-radius: 12px;
+    box-shadow: 0 0 10px #ccc;
+}
+
+.about h2, .contact h2 {
+    margin-bottom: 15px;
+}
+
+/* فوتر */
+footer {
+    text-align: center;
+    background: #4b0082;
+    color: white;
+    padding: 15px 0;
+    margin-top: 40px;
+}
+/* سبد خرید */
+.cart-icon {
+    cursor: pointer;
+    font-size: 20px;
+    background: #ffea00;
+    padding: 8px 15px;
+    border-radius: 8px;
+    color: #4b0082;
+}
+
+.cart-box {
+    position: fixed;
+    top: 80px;
+    left: 20px;
+    width: 260px;
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px #aaa;
+    display: none;
+}
+
+.cart-box ul {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0;
+}
+
+.cart-box li {
+    border-bottom: 1px solid #ddd;
+    padding: 5px 0;
+}
+
+.close-btn {
+    width: 100%;
+    padding: 8px;
+    border: none;
+    background: #222;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.delete-btn {
+    background: red;
+    color: white;
+    border: none;
+    padding: 4px 8px;
+    margin-right: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.print-btn {
+    width: 100%;
+    padding: 8px;
+    background: #ffea00;
+    border: none;
+    color: #4b0082;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+
+.print-btn:hover {
+    background: #e6d300;
+}
+/* انیمیشن ورود کارت‌ها */
+@keyframes fadeUp {
+    0% {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* کارت‌ها هنگام نمایش انیمیشن دارند */
+.product-card {
+    animation: fadeUp 0.8s ease;
+    transition: 0.4s ease;
+    border: 2px solid transparent;
+}
+
+/* افکت شناور شدن هنگام هاور */
+.product-card:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 12px 25px rgba(75, 0, 130, 0.25);
+    border-color: #ffea00; /* خط زرد دور کارت */
+}
